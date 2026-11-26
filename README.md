@@ -18,8 +18,7 @@ I am also happy to relocate within New Zealand or to Australia.
 
 **[QuantX](https://reinhardtweyers.com/projects/quantx)**<br>
 An AI trading app for stocks, on the web and as an installable phone app.
-It currently has ~2,000 users and
-Over US$500,000 of user capital trades through its agent.<br>
+It currently has ~2,000 users.<br>
 `React` `Node.js` `Anthropic API` `Solidity` `MySQL`
 
 **[Caskt](https://reinhardtweyers.com/projects/caskt)**<br>
