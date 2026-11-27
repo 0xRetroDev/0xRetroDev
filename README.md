@@ -27,10 +27,11 @@ It currently has  ~2,700 active installs.
 The [source code](https://github.com/0xRetroDev/caskt) is public.<br>
 `TypeScript` `Electron` `React` `SQLite`
 
-**[Everroad](https://reinhardtweyers.com/projects/everroad)**<br>
-An open-world driving game with a world that is generated as you drive.
-Built on rust and integrated with Steamworks..<br>
-`three.js` `JavaScript` `Electron` `Steamworks`
+**[Lurensic](https://reinhardtweyers.com/projects/lurensic)**<br>
+An open source engine that catches AI attack agents inside web apps.
+It leads them into decoys and reports which account and address attacked.
+The [source code](https://github.com/agenticslabs-xyz/lurensic) is public.<br>
+`Rust` `WebAssembly` `TypeScript` `Node.js`
 
 ## Open source
 
