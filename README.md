@@ -10,7 +10,7 @@ My work covers AI agents, full-stack web apps and security.
 Most of my product work is in private repos.
 You can read about it on [my website](https://reinhardtweyers.com).
 
-I am looking for a full-time senior software engineering role.
+I am looking for a full-time software engineering role.
 I am open to remote work.
 I am also happy to relocate within New Zealand or to Australia.
 
@@ -39,14 +39,11 @@ The [source code](https://github.com/agenticslabs-xyz/lurensic) is public.<br>
 | --- | --- |
 | [phaser-hidpi](https://github.com/sparkade-labs/phaser-hidpi) | Fixes blurry text in Phaser 4 on high-resolution screens. |
 | [Unity Guard](https://github.com/0xRetroDev/unity-guard) | Scans Unity builds for leaked keys and unsafe code. |
+| [Omen-1](https://github.com/agenticslabs-xyz/omen) | Worlds first Consensus Language Model (CLM). |
 
 ## Stack
 
-**Languages:** JavaScript, TypeScript, C#, Solidity, PHP, SQL<br>
-**Web and apps:** Node.js, React, Next.js, Astro, Electron, Tailwind<br>
-**AI:** Anthropic API, agents and tool use, ElevenLabs<br>
-**Infrastructure:** MySQL, SQLite, Redis, Docker, Cloudflare<br>
-**Games and 3D:** three.js, Unity, Phaser, React Three Fiber
+As you can see I dabble in a lot of different ecosystems, and with the world moving as fast as it does, I find myself constantly learning new things, so my stack is ever evolving. 
 
 ## Contact
 
